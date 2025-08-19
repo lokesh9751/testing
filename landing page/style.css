@@ -1,0 +1,23 @@
+*{
+    margin: 0px;
+    padding: 0px;
+}
+
+body{
+    background-color: black;
+}
+
+.nav-bar{
+    font-size: 1.1      rem;
+    color: white;
+    font-family: sans-serif;
+    font-weight: 600;
+    padding: 20px 40px;
+    display: flex;
+    justify-content: space-between;
+}
+
+.nav-bar-gap{
+    display: flex;
+    gap: 30px;
+}

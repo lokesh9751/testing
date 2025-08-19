@@ -1,0 +1,383 @@
+*{
+    margin: 0px;
+    padding: 0px;
+}
+
+body{
+    font-family: 'Open Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, system-ui , 'Helvetica Neue', sans-serif;
+    color: white;
+    background-color: #0d1117;
+}
+
+.nav{
+    
+    display: flex;
+    flex-direction: column;
+    font-weight: 600;
+    font-size: 40px;
+    overflow: hidden;
+    z-index: 999;
+    position: fixed;
+    height: 100%;
+    
+}
+
+.MLIC-name{
+    font-size: 50px;
+    margin: 10px;
+    transition: color 0.3s ease;
+}
+
+.MLIC-name:hover{
+    color: #D0A566;
+}
+
+.nav-t{
+    width: 20vw;
+    background-color: #161b22;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+    font-size: 0.938rem;
+    gap: 25px;
+    box-sizing: border-box;
+}
+
+/* .i-hover {
+    width: 50%;
+    background-color: #414244;
+    padding: 10px 10px;
+    border-radius: 5px;
+    font-size: 20px;
+    cursor: pointer;
+    transition: background-color 0.2s ease-in-out;
+    display: inline-block;
+} */
+
+/* .i-hover:hover {
+    background-color: #0d1117;
+} */
+
+.i-hover{
+    display: none;
+}
+
+.list, .list-sp{
+    width: 50%;
+    background-color: #414244;
+    padding: 10px 40px 10px 20px;
+    border-radius: 5px;
+    transition: background-color 0.2s ease;
+    list-style: none;
+    font-size: 20px;
+    cursor: pointer;
+}
+
+.list:hover{
+    background-color: #0d1117;
+}
+
+
+.list-sp{
+    background-color: rgb(8, 102, 255);
+}
+
+.list-sp:hover{
+    background-color: rgb(7, 82, 202);
+}
+
+.main-div {
+    display: flex;
+    height: 100%;
+    box-sizing: border-box;
+}
+
+.right {
+    background-color: #0d1117;
+    height: 100%;
+    width: calc(100% - 20vw);
+    display: flex;
+    flex-direction: column;
+    align-items: center ;
+    padding-top: 20px;
+    margin-left: 20vw;
+}
+
+.search-div{
+    margin-bottom: 30px;
+}
+.search{
+    font-size: 18px;
+    border: 2px solid #30363d;
+    border-radius: 20px;
+    background-color: #161b22;
+    color: white;
+    width: 30vw;
+    height: 6vh;
+    padding: 10px;
+}
+
+.pf-username{
+    background-color: #161b22;
+    padding: 10px;
+    border-radius: 10px;
+    width: 40vw;
+    height: fit-content;
+    color: rgb(255, 255, 255);
+    display: flex;
+    flex-direction: column;
+    align-items:flex-start;
+    margin-bottom: 20px;
+}
+
+.postbtn{
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+    margin-bottom: 30px;
+}
+
+.btninput{
+    width: 30rem;
+    height: 5rem;
+}
+
+.btnsubmit{
+    width: 5rem;
+    height: 3rem;
+}
+
+.user-info{
+    width: 30vw;
+    display: flex;
+    flex-direction: row;
+    margin: 0px 0px 20px 60px;
+    justify-content: space-between;
+    flex-wrap: wrap;
+}
+
+.user-main, .user-date{
+    display: flex;
+    flex-direction: column;
+    margin-top: -40px;
+}
+
+.profile-photo{
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    display: inline-block;
+}
+
+.day, .date, .name{
+    font-size: 15px;
+    font-weight: 600;
+}
+
+.username{
+    font-size: 15px;
+    color: lightgray;
+    font-weight: 500;
+}
+
+.paragraph{
+    display: block;
+}
+
+.lorem{
+    display: flex;
+    flex-wrap: wrap;
+    margin-bottom: 10px;
+}
+
+.div-reply-ago-span{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+}
+
+.div-reply-ago{
+    width: 30vw;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.ri-heart-line{
+    font-size: 30px;
+    margin-right: 20px;
+}
+
+.button-reply{
+    background-color: #30363d;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    font-size: 15px;
+    padding: 10px;
+    transition: background-color 0.2s ease-in-out;
+}
+
+.p-ago{
+    font-size: 15px;
+    font-style: italic;
+    color: lightgoldenrodyellow;
+}
+
+.button-reply:hover{
+    background-color: rgb(8, 102, 255);
+}
+
+@media (max-width: 768px){
+
+    .list, .list-sp{
+    display: none;
+    }
+
+    .i-hover{
+    background-color: #414244;
+    padding: 10px 10px;
+    border-radius: 5px;
+    list-style: none;
+    font-size: 20px;
+    cursor: pointer;
+    transition: background-color 0.2s ease-in-out;
+    }
+
+    .i-hover:hover{
+    background-color: #0d1117;
+    }
+
+    .ri-add-large-line{
+    background-color: rgb(8, 102, 255);
+    }
+
+
+    .ri-add-large-line, .ri-home-4-line, .ri-message-2-line, .ri-notification-2-line {
+        display: inline-block;
+    }
+
+    .MLIC-name{
+    font-size: 40px;
+    }
+
+    .pf-username{
+    background-color: #161b22;
+    padding: 10px;
+    border-radius: 10px;
+    width: 60vw;
+    height: fit-content;
+    color: rgb(255, 255, 255);
+    display: flex;
+    flex-direction: column;
+    align-items:flex-start;
+    margin-bottom: 20px;
+    }
+
+    .div-reply-ago{
+    width: 50vw;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    }
+
+    .user-info{
+    width: 50vw;
+    display: flex;
+    flex-direction: row;
+    margin: 0px 0px 20px 60px;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    }
+    
+}
+
+@media (max-width: 600px){
+    .search{
+        width: 40vw;
+        height: 5vh;
+        padding: 5px 10px 5px 10px;
+    }
+    .user-date{
+        display: none;
+    }
+    
+    .MLIC-name{
+    font-size: 30px;
+    }
+
+    .pf-username{
+    background-color: #161b22;
+    padding: 10px;
+    border-radius: 10px;
+    width: 60vw;
+    height: fit-content;
+    color: rgb(255, 255, 255);
+    display: flex;
+    flex-direction: column;
+    align-items:flex-start;
+    margin-bottom: 20px;
+    }
+
+    .div-reply-ago{
+    width: 45vw;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    }
+}
+
+@media (max-width: 370px){
+
+    .pf-username{
+        padding: 30px;
+    }
+
+    .user-date{
+        display: none;
+    }
+
+    .MLIC-name{
+    font-size: 20px;
+    }
+
+    .i-hover{
+    background-color: #414244;
+    padding: 10px 10px;
+    border-radius: 5px;
+    list-style: none;
+    font-size: 15px;
+    cursor: pointer;
+    transition: background-color 0.2s ease-in-out;
+    }
+
+    .i-hover:hover{
+    background-color: #0d1117;
+    }
+
+    .ri-add-large-line{
+    background-color: rgb(8, 102, 255);
+    }
+
+
+    .ri-add-large-line, .ri-home-4-line, .ri-message-2-line, .ri-notification-2-line {
+        display: inline-block;
+    }
+
+    .pf-username{
+    background-color: #161b22;
+    padding: 10px;
+    border-radius: 10px;
+    width: 55vw;
+    height: fit-content;
+    color: rgb(255, 255, 255);
+    display: flex;
+    flex-direction: column;
+    align-items:flex-start;
+    margin-bottom: 20px;
+    }
+}
+
+

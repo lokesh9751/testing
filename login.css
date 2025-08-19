@@ -1,0 +1,240 @@
+*{
+    margin: 0px;
+    padding: 0px;
+}
+
+body{
+    background-color: #0d1117;
+    font-family: "Public Sans Web", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol";
+    overflow-x: hidden;
+}
+
+.main-div{
+    display: flex;
+    flex-direction: column;
+}
+
+.us-login-header{
+    width: 100%;
+    background-color: rgb(17, 46, 81);
+    color: rgb(255, 255, 255);
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    box-sizing: border-box;
+}
+
+.us-login-header-text{
+    font-size: 12px;
+    font-weight: 400;
+    padding-top: 10px;
+    padding-bottom: 10px;
+}
+
+.us-login-header-text-2{
+    text-decoration: underline;
+    cursor: pointer;
+}
+
+.us-login-img{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    height: 72px;
+}
+
+.us-login-img-2{
+    width: 100px;
+    height: 100px;
+    margin-top:40px;
+}
+
+.main-div-2{
+    margin-top: 50px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.main-div-3{
+    width: fit-content;
+    background-color: #161b22;
+    padding-top: 50px;
+    padding-bottom: 50px;
+    padding-left: 50px;
+    padding-right: 50px;
+    border-radius: 10px;
+    margin-bottom: 50px;
+}
+
+.button-side{
+    display: inline-block;
+    padding: 3px;
+    background-color: rgb(240, 240, 240);
+    border-radius: 22px;
+    box-sizing: border-box;
+}
+
+.button-sign-in{
+    border: solid;
+    border-color: rgb(0, 113, 187);
+    border-radius: 22px;
+    border-width: 2px;
+    color: rgb(0, 113, 187);
+    background-color: white;
+    font-weight: 700;
+    font-size: 20px;
+    padding-left: 80px;
+    padding-right: 80px;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    cursor: pointer;
+}
+
+.button-c-a-2{
+    border: none;   
+    color: rgb(0, 113, 187);
+    background: transparent;
+    font-weight: 700;
+    font-size: 20px;
+    padding-left: 30px;
+    padding-right: 40px;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    cursor: pointer;
+}
+
+.button-below{
+    font-size: 28px;
+    font-weight: 700;
+    color: white;
+    margin-top: 30px;
+}
+
+.input-area{
+    margin-top: 30px;
+}
+
+.label-email-password{
+    font-size: 16px;
+    color: white;
+    font-weight: 700;
+    display: flex;
+    flex-direction: column;
+}
+
+.email-pls-placeholder{
+    padding: 15px 20px 15px 20px;
+    margin-top: 10px;
+    border: solid;
+    border-width: 1px;
+    border-color: rgb(216, 216, 216);
+    border-radius: 5px;
+    font-size: 20px;
+}
+
+.email-pls-placeholder:focus{
+    outline: none;
+    border-color: rgb(0, 113, 187);
+    border-width: 3px;
+}
+
+.password-input{
+    margin-top: 30px;
+}
+
+.show-password{
+    margin-top: 10px;
+}
+
+.show-password-text {
+    color: white;
+    font-size: 17px;
+    padding-left: 5px;
+}
+
+.checkbox{
+    scale: 1.1;
+}
+
+.submit-button{
+    margin-top: 40px;
+    width: 100%;
+    padding: 15px 0px 15px 0px;
+    color: white;
+    background-color: rgb(0, 113, 187);
+    border: none;
+    border-radius: 5px;
+    font-size: 20px;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.submit-button:hover{
+    background-color: rgb(32, 84, 187);
+}
+
+.dash{
+    margin-top: 30px;
+    border: solid;
+    border-width: 1px;
+    border-color: rgb(197, 197, 197);
+}
+
+.pass-forgot{
+    margin-top: 15px
+}
+
+.pass-forgot-2{
+    text-decoration: underline;
+    color: rgb(0, 113, 187);
+}
+
+.watermark{
+    font-weight: 600;
+    margin-top: -30px;
+    color: red;
+    padding-bottom: 20px;
+}
+
+@media (max-width: 600px) {
+    .us-login-header-text{
+        padding-right: 10px;
+        padding-left: 10px;
+    }
+
+    .button-side{
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        width: 80%;
+    }
+
+    .us-login-header{
+        width: 100%;
+        box-sizing: border-box;
+    }
+
+    .main-div-3 {
+        width: 95vw;
+        min-width: unset;
+        max-width: 90vw;
+        padding-left: 10px;
+        padding-right: 10px;
+        box-sizing: border-box;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .button-below{
+        font-size: 1.563rem;
+    }
+
+    .input-area{
+        width: calc(90vw - 10vw);
+    }
+}
+    

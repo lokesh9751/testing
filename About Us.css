@@ -1,0 +1,42 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    overflow: hidden;
+    background-color: black;
+}
+
+body{
+    font-family: Roboto;
+}
+
+p, h1{
+    background-color: rgba(0, 0, 0, 0.363);
+    line-height: 50px;
+    padding: 20px;
+border-radius: 20px;
+}
+
+h1{
+    border-bottom: solid;
+    border-width: 2px;
+    border-color: rgb(255, 255, 255);
+}
+
+p{
+    width: 65vw;
+}
+
+div{
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    color: white;
+    display: flex;
+    height: 100vh;
+    padding-top: 20px;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+    gap: 50px;
+    font-size: 2rem;
+}
